@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Profile</title>
+    <link rel="stylesheet" href="../styles/profile.css" />
+  </head>
+   <header class="navbar">
+      <div class="social-icons">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-tiktok"></i>
+        <i class="fab fa-youtube"></i>
+        <a href="./index.html" class="home-btn">🏠 Trang chủ</a>
+      </div>
+    </header>
+  <body onload="loadUser()">
+    <div class="container">
+      <div class="header">
+        <span>👤 User: <strong>ryan</strong></span>
+        <div class="buttons"> 
+        <button class="logout" onclick="logoutUser()">Log out</button>
+        <button class="save-btn" onclick="saveUser()">✔ Save</button>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="profile-top">
+          <img
+            src="https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mp&f=y"
+            alt="Avatar"
+            class="avatar"
+          />
+          <div class="info">
+            <p>
+              <a href="mailto:hien@gmail.com">hien@gmail.com</a> -
+              Administrator
+            </p>
+            <p class="avatar-note">
+              Avatar by <a href="https://gravatar.com">gravatar.com</a>. Or
+              upload your own...
+            </p>
+          </div>
+        </div>
+        <form class="account-form">
+          <h2>Account</h2>
+          <label
+            >Username
+            <input type="text" value="" id="username" />
+          </label>
+          <label
+            >Email <span class="required">*</span>
+            <input type="email" value="" id="email" />
+          </label>
+          <label
+            >Password
+            <input type="password" value="" id="password" />
+          </label>
+          <label
+            >Full name <span class="required">*</span>
+            <input type="text" value="" id="fullName" />
+          </label>
+
+          <label
+            >Language
+            <select>
+              <option selected>English</option>
+              <option>Spanish</option>
+              <option>Vietnamese</option>
+            </select>
+          </label>
+        </form>
+      </div>
+    </div>
+    <script src="../scripts/profile.js"></script>
+  </body>
+</html>

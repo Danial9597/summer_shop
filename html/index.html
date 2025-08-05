@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop</title>
+    <link rel="stylesheet" href="../styles/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Banner lớn giới thiệu shop -->
+<section class="hero-banner">
+  <img src="https://i.pinimg.com/1200x/75/f6/6f/75f66f58e887cb08b2adda37a5425916.jpg" alt="Giới thiệu cửa hàng thời trang" />
+  <div class="hero-text">
+    <h1>Chào mừng đến với Shop của chúng tôi!</h1>
+    <p>Khám phá những sản phẩm thời trang mới nhất 🌟</p>
+    <a href="index.html" class="hero-btn">MUA NGAY</a>
+  </div>
+</section>
+   <header class="navbar">
+  <div class="social-icons">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-tiktok"></i>
+    <i class="fab fa-youtube"></i>
+  </div>
+  <nav class="menu">
+    <a href="cart.html">CART</a>
+    <a href="index.html">SHOP</a>
+    <a href="#">GALLERY</a>
+    <a href="#">CONTACT</a>
+    <a href="./profile.html" id="accountLink">MY ACCOUNT</a>
+  </nav>
+</header>
+
+<!-- Chat icon -->
+<div class="chatbox" id="chatbox">
+  <i class="fas fa-comment-dots"></i>
+</div>
+
+<!-- Chat form -->
+<div class="chat-form" id="chatForm">
+  <div class="chat-header">
+    <span>Hỗ trợ trực tuyến</span>
+    <button id="closeChat">&times;</button>
+  </div>
+  <div class="chat-body">
+  <div class="chat-messages" id="chatMessages">
+    <!-- Tin nhắn sẽ được thêm vào đây -->
+  </div>
+  <textarea id="chatInput" placeholder="Nhập tin nhắn..."></textarea>
+  <button id="sendChat">Gửi</button>
+</div>
+</div>
+
+    <main>
+      <div class="product-list" id="product-list"></div>
+
+      
+    </main>
+    <footer class="site-footer">
+      &copy; 2025 My Product Store. All rights reserved.
+    </footer>
+
+    <script src="../scripts/index.js"></script>
+  </body>
+</html>
